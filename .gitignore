@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# Local runtime config (may contain API keys) & large Whisper model weights
+config.json
+models/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
